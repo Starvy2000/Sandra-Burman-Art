@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<!--Definierar vilken version av HTML jag använder-->
+<html lang="sv">
+  <!--Visar vilket språk det är skrivet i-->
+  <head>
+    <!--Ger information, men syns ej på websidan-->
+    <meta charset="utf-8" />
+    <!--Definierar teckenkodning-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--Gör så att sidan är responsiv och anpassar sig efter skärmstorlek-->
+    <title>Sandra Burman Art</title>
+    <!--Titel på sidan som visas i fliken i webbläsaren-->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="assets/css/boxicons.min.css" />
+    <!-- Boxicons CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <!-- Custom styles CSS -->
+    <script src="assets/js/boxicons.js"></script>
+    <!-- Boxicons JS -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <!-- Länk till Boxicons CSS -->
+  </head>
+  <body>
+    <!--Innehåller huvudinnehållet på sidan-->
+    <header class="p-3 border-bottom">
+      <!--Header med padding och en bottenkant-->
+      <div class="container">
+        <!--Container för att centrera innehållet-->
+        <nav class="navbar navbar-expand-md">
+          <!--Navigationsfält som expanderar på större skärmar-->
+          <a href="index.html" class="navbar-brand d-flex align-items-center">
+            <i class="bx bx-palette" style="font-size: 1.5rem"></i>
+            <span class="ms-2">Sandra Burman Art</span>
+          </a>
+          <!--Logotyp med ikon och text, här kan man lägga till en mer custom logotyp i framtiden som är mer anpassat till sidan/varumärket-->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <!--Knapp för att visa/dölja menyn på mindre skärmar, detta för att innehållet ej får plats på mindre skärmar, då har jag istället en hamburger meny.-->
+          <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto mb-2 mb-md-0">
+              <!--Onumrerad lista, med bootstrap klass för navigationsmeny och med positionering-->
+              <li class="nav-item">
+                <a href="index.html" class="nav-link">Startsida</a>
+              </li>
+              <!--Länk till startsidan-->
+              <li class="nav-item">
+                <a href="produkter.html" class="nav-link">Produkter</a>
+              </li>
+              <!--Länk till produktsidan-->
+              <li class="nav-item">
+                <a href="kontakt.html" class="nav-link active">Kontakt</a>
+              </li>
+              <!--Länk till kontaktsidan-->
+              <li class="nav-item">
+                <a href="varukorg.html" class="nav-link">Varukorg</a>
+              </li>
+              <!--Länk till varukorgssidan-->
+            </ul>
+            <form class="d-flex ms-md-3 mt-3 mt-md-0">
+              <input
+                type="search"
+                class="form-control"
+                placeholder="Ange sökord..."
+              />
+              <!--Formulär för sökfunktion-->
+              <button type="submit" class="btn btn-outline-secondary ms-2">
+                Sök
+              </button>
+              <!--Knapp för att skicka sökningen-->
+            </form>
+          </div>
+          <!-- Menyn som kollapsar vid mindre skärmar till en hamburger meny, men som visas som en vanlig meny på större skärmar. Menyn har länkar till andra sidor på webplatsen samt en sökfunktion. -->
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      <!--Huvudinnehållet på sidan i en container-->
+      <section class="p-5 bg-light">
+        <!--Sektion med padding och ljus bakgrund-->
+        <h1>Kontakt</h1>
+        <!--Huvudrubrik på sidan-->
+        <form action="feedback.html" method="get">
+          <!--Formulär som skickar data till feedback.html-->
+          <div class="mb-3">
+            <!--Marginal under elementet-->
+            <label for="namn" class="form-label">Namn</label>
+            <!--Etikett för inputfältet-->
+            <input
+              type="text"
+              class="form-control"
+              id="namn"
+              placeholder="Ditt namn"
+              required
+            />
+            <!--Inputfält för namn-->
+          </div>
+          <div class="mb-3">
+            <label for="epost" class="form-label">E-post</label>
+            <input
+              type="email"
+              class="form-control"
+              id="epost"
+              placeholder="din@email.se"
+              required
+            />
+            <!--Inputfält för e-post-->
+          </div>
+          <div class="mb-3">
+            <label for="meddelande" class="form-label">Meddelande</label>
+            <textarea
+              class="form-control"
+              id="meddelande"
+              rows="5"
+              placeholder="Skriv ditt meddelande här..."
+              required
+            ></textarea>
+            <!--Textarea för meddelande-->
+          </div>
+          <button type="submit" class="btn btn-secondary bg-dark rounded-0">
+            Skicka
+          </button>
+          <!--Knapp för att skicka formuläret-->
+        </form>
+      </section>
+      <!-- Länkar till sociala medier -->
+    </main>
+    <footer class="border-top py-3 mt-5">
+      <!--Sidfot med en linje och padding och top margin-->
+      <div class="container">
+        <!--Container för att centrera innehållet-->
+        <div class="row align-items-center justify-content-between">
+          <!--Rad för att centrera innehållet horisontellt och separerar innehållet i varsin ände-->
+          <div
+            class="col-12 col-md-6 text-start d-flex align-items-center justify-content-md-start justify-content-center mb-2 mb-md-0"
+          >
+            <!--Kolumn för vänster innehåll, centrerat på mindre skärmar-->
+            <small
+              >&copy; 2025 Sandra Burman Art. Alla rättigheter
+              förbehållna.</small
+            >
+            <!--Text med copyright information-->
+          </div>
+          <div
+            class="col-12 col-md-6 text-end d-flex align-items-center justify-content-md-end justify-content-center"
+          >
+            <!--Kolumn för höger innehåll, centrerat på mindre skärmar och hamnar då under copyright informationen-->
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              class="text-dark ms-2"
+              aria-label="Instagram"
+            >
+              <i class="bx bxl-instagram" style="font-size: 1.5rem"></i>
+              <!--Instagram ikon-->
+            </a>
+            <!--Länk till Instagram-->
+            <a
+              href="https://www.facebook.com/"
+              target="_blank"
+              class="text-dark ms-2"
+              aria-label="Facebook"
+            >
+              <i class="bx bxl-facebook" style="font-size: 1.5rem"></i>
+              <!--Facebook ikon-->
+            </a>
+            <!--Länk till Facebook-->
+            <a
+              href="https://www.pinterest.com/"
+              target="_blank"
+              class="text-dark ms-2"
+              aria-label="Pinterest"
+            >
+              <i class="bx bxl-pinterest" style="font-size: 1.5rem"></i>
+              <!--Pinterest ikon-->
+            </a>
+            <!--Länk till Pinterest-->
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!--Länk till Bootstrap JS för interaktivitet-->
+  </body>
+</html>

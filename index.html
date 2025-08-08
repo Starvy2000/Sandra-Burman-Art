@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<!--Definierar vilken version av HTML jag använder-->
+<html lang="sv">
+  <!--Visar vilket språk det är skrivet i-->
+  <head>
+    <!--Ger information, men syns ej på websidan-->
+    <meta charset="utf-8" />
+    <!--Definierar teckenkodning-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--Gör så att sidan är responsiv och anpassar sig efter skärmstorlek-->
+    <title>Sandra Burman Art</title>
+    <!--Titel på sidan som visas i fliken i webbläsaren-->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="assets/css/boxicons.min.css" />
+    <!-- Boxicons CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <!-- Custom styles CSS -->
+    <script src="assets/js/boxicons.js"></script>
+    <!-- Boxicons JS -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <!-- Länk till Boxicons CSS -->
+  </head>
+  <body>
+    <!--Innehåller huvudinnehållet på sidan-->
+    <header class="p-3 border-bottom">
+      <!--Header med padding och en bottenkant-->
+      <div class="container">
+        <!--Container för att centrera innehållet-->
+        <nav class="navbar navbar-expand-md">
+          <!--Navigationsfält som expanderar på större skärmar-->
+          <a href="index.html" class="navbar-brand d-flex align-items-center">
+            <i class="bx bx-palette" style="font-size: 1.5rem"></i>
+            <span class="ms-2">Sandra Burman Art</span>
+          </a>
+          <!--Logotyp med ikon och text, här kan man lägga till en mer custom logotyp i framtiden som är mer anpassat till sidan/varumärket-->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <!--Knapp för att visa/dölja menyn på mindre skärmar, detta för att innehållet ej får plats på mindre skärmar, då har jag istället en hamburger meny.-->
+          <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto mb-2 mb-md-0">
+              <!--Onumrerad lista, med bootstrap klass för navigationsmeny och med positionering-->
+              <li class="nav-item">
+                <a href="index.html" class="nav-link active">Startsida</a>
+              </li>
+              <!--Länk till startsidan med aktiv klass-->
+              <li class="nav-item">
+                <a href="produkter.html" class="nav-link">Produkter</a>
+              </li>
+              <!--Länk till produktsidan-->
+              <li class="nav-item">
+                <a href="kontakt.html" class="nav-link">Kontakt</a>
+              </li>
+              <!--Länk till kontaktsidan-->
+              <li class="nav-item">
+                <a href="varukorg.html" class="nav-link">Varukorg</a>
+              </li>
+              <!--Länk till varukorgssidan-->
+            </ul>
+            <form class="d-flex ms-md-3 mt-3 mt-md-0">
+              <input
+                type="search"
+                class="form-control"
+                placeholder="Ange sökord..."
+              />
+              <!--Formulär för sökfunktion-->
+              <button type="submit" class="btn btn-outline-secondary ms-2">
+                Sök
+              </button>
+              <!--Knapp för att skicka sökningen-->
+            </form>
+          </div>
+          <!-- Menyn som kollapsar vid mindre skärmar till en hamburger meny, men som visas som en vanlig meny på större skärmar. Menyn har länkar till andra sidor på webplatsen samt en sökfunktion. -->
+        </nav>
+      </div>
+    </header>
+    <main>
+      <!--Huvudinnehållet på sidan-->
+      <section class="rounded-2 text-center position-relative">
+        <img
+          src="assets/images/kungsfiskare-1.jpeg"
+          class="img-fluid w-100"
+          alt="Teckning av en kungsfiskare med färgpennor"
+          style="object-fit: cover"
+        />
+        <!--Stor bild på kungsfiskare som täcker längs med hela skärmen-->
+        <a
+          href="kontakt.html"
+          class="btn btn-outline-dark rounded-0 btn-lg position-absolute start-50 translate-middle-x"
+          style="bottom: 40px; z-index: 2"
+        >
+          Kontakta mig <i class="bx bx-right-arrow-alt align-middle ms-2"></i>
+        </a>
+        <!--Call to action knapp som leder till kontaktformuläret, med positionering som placerar den ovanpå den stora bilden med kungsfiskaren-->
+      </section>
+      <section class="container my-4 mb-5 p-3 bg-light text-center mt-5">
+        <h1>Konst med fokus på naturen</h1>
+        <!--Huvudrubrik på sidan-->
+        <p class="mx-auto px-5" style="max-width: 900px">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Enim non
+          odio dicta accusamus dolores delectus ut in magnam tempore ratione
+          provident laudantium a ducimus mollitia adipisci, animi excepturi
+          sapiente at dolor exercitationem suscipit molestiae! Maxime
+          consectetur ea quasi reiciendis accusantium quae fugit non incidunt
+          sequi. Corrupti esse rerum magni ad ullam impedit, ipsam praesentium
+          ut dolor, expedita molestias adipisci minus minima voluptatum dolorum
+          iste quas! Sunt placeat quisquam, facere nisi eligendi at architecto
+          quidem!
+        </p>
+        <!--Kort beskrivning av sidan, kan ändras till något mer personligt i framtiden-->
+      </section>
+      <section class="container my-4">
+        <!--Container för att centrera innehållet som ovan-->
+        <h2 class="mb-3">Orginalkonst</h2>
+        <!--Rubrik för del med utvalda produkter-->
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+          <!--Rader och kolumner för att visa produkterna i ett rutnät, 2 kolumner på större skärmar och 1 kolumn på mindre skärmar-->
+          <div class="col">
+            <!--Kolumn för första produkten-->
+            <div class="card h-100 rounded-0">
+              <!--Kort för produkten med bild och information, tagit bort standard avrundningen på kanterna-->
+              <img
+                src="assets/images/kungsfiskare-2.jpeg"
+                class="card-img-top rounded-0"
+                alt="Akvarellmålning av två kungsfiskare"
+              />
+              <!--Bild på produkten med alternativ text-->
+              <div class="card-body">
+                <!--Egen div för annat innehåll under bilden i kortet-->
+                <h3 class="card-title">"Två Kungsfiskare" i akvarell</h3>
+                <!--Titel på produkten-->
+                <p class="card-text fst-italic">1400 kr</p>
+                <!--Pris på produkten i kursiv stil-->
+                <button class="btn btn-outline-dark rounded-0">
+                  Mer information
+                </button>
+                <!--Knapp för att visa mer information om produkten, kan länka till en separat sida i framtiden-->
+              </div>
+            </div>
+          </div>
+          <!--Nedanför kommer ytterligare ett kort med samma struktur-->
+          <div class="col">
+            <div class="card h-100 rounded-0">
+              <img
+                src="assets/images/berguv-1.jpeg"
+                class="card-img-top rounded-0"
+                alt="Produkt 2"
+              />
+              <div class="card-body">
+                <h3 class="card-title">"Berguv i skogen" i akvarell</h3>
+                <p class="card-text fst-italic">1300 kr</p>
+                <button class="btn btn-outline-dark rounded-0">
+                  Mer information
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-4">
+          <a href="produkter.html" class="btn btn-secondary bg-dark rounded-0"
+            >Visa alla</a
+          >
+          <!--Länk till sidan med alla produkter-->
+        </div>
+      </section>
+    </main>
+    <footer class="border-top py-3 mt-5">
+      <!--Sidfot med en linje och padding och top margin-->
+      <div class="container">
+        <!--Container för att centrera innehållet-->
+        <div class="row align-items-center justify-content-between">
+          <!--Rad för att centrera innehållet horisontellt och separerar innehållet i varsin ände-->
+          <div
+            class="col-12 col-md-6 text-start d-flex align-items-center justify-content-md-start justify-content-center mb-2 mb-md-0"
+          >
+            <!--Kolumn för vänster innehåll, centrerat på mindre skärmar-->
+            <small
+              >&copy; 2025 Sandra Burman Art. Alla rättigheter
+              förbehållna.</small
+            >
+            <!--Text med copyright information-->
+          </div>
+          <div
+            class="col-12 col-md-6 text-end d-flex align-items-center justify-content-md-end justify-content-center"
+          >
+            <!--Kolumn för höger innehåll, centrerat på mindre skärmar och hamnar då under copyright informationen-->
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              class="text-dark ms-2"
+              aria-label="Instagram"
+            >
+              <i class="bx bxl-instagram" style="font-size: 1.5rem"></i>
+              <!--Instagram ikon-->
+            </a>
+            <!--Länk till Instagram-->
+            <a
+              href="https://www.facebook.com/"
+              target="_blank"
+              class="text-dark ms-2"
+              aria-label="Facebook"
+            >
+              <i class="bx bxl-facebook" style="font-size: 1.5rem"></i>
+              <!--Facebook ikon-->
+            </a>
+            <!--Länk till Facebook-->
+            <a
+              href="https://www.pinterest.com/"
+              target="_blank"
+              class="text-dark ms-2"
+              aria-label="Pinterest"
+            >
+              <i class="bx bxl-pinterest" style="font-size: 1.5rem"></i>
+              <!--Pinterest ikon-->
+            </a>
+            <!--Länk till Pinterest-->
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!--Länk till Bootstrap JS för interaktivitet-->
+  </body>
+</html>

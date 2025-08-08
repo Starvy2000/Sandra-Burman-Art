@@ -1,0 +1,47 @@
+/* Tar bort linjer som fanns mellan ikoner */
+footer .text-end a {
+  text-decoration: none !important;
+}
+body {
+  /*Välja bakgrundsfärg som gäller för hela sidan*/
+  font-family: "Assistant", "Helvetica", Arial, sans-serif;
+  /*Val av typsnitt som kan specificeras ytterligare*/
+  font-size: 1rem;
+  /*Standardstorlek för texten, som kan ändras i specifika element*/
+  line-height: 1.5;
+  /*Radavstånd för att göra texten mer läsbar*/
+  color: #424242;
+  /*Standardfärg på texten som kan specificeras ytterligare*/
+  /*Jag har valt att skapa standarden för texten under body{} istället för p{} för att ändringarna även ska gälla för listorna li{}*/
+}
+h1 {
+  font-family: "Georgia", Arial, sans-serif;
+  /*Val av typsnitt för rubriker*/
+  font-size: 2rem;
+  /*Storlek på huvudrubriker*/
+  margin-bottom: 1rem;
+  /*Marginal under rubriker för att skapa avstånd till nästa element*/
+  color: black;
+  /*Färg på rubriker*/
+}
+/*Rubrikerna h1, h2 och h3 har samma typsnitt, färg och margin men olika storlekar*/
+h2 {
+  font-family: "Georgia", Arial, sans-serif;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: black;
+}
+h3 {
+  font-family: "Georgia", Arial, sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: black;
+}
+p {
+  line-height: 1.7;
+  /*Radavstånd för att göra texten mer läsbar*/
+}
+th {
+  font-weight: normal;
+  /*Normal tyngd på texten i tabellhuvuden, standard är annars bold*/
+}
